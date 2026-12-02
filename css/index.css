@@ -50,6 +50,7 @@ img{
     border-bottom: 5px solid white;
 }
 .nav-icons{
+    text-decoration: none;
     display: flex;
     align-items: center;
     flex-shrink: 0;
