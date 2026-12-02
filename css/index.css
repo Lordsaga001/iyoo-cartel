@@ -65,7 +65,6 @@ img{
     background-color: white;
 }
 .nav-icons .nav-btn{
-    text-decoration: none;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -83,6 +82,7 @@ img{
 }
 .nav-icons i{
     color: rgb(17, 87, 198);
+    text-decoration: none;
 }
 .nav-toggle{
     display: none;
